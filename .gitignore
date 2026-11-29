@@ -17,3 +17,13 @@ models/*.joblib
 
 # Generated reports/figures can be selectively committed
 .DS_Store
+.venv/
+.venv-1/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.DS_Store
+
+
+
