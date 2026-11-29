@@ -14,6 +14,7 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 models/*.joblib
+!models/stroke_pipeline.joblib
 
 # Generated reports/figures can be selectively committed
 .DS_Store
